@@ -54,11 +54,14 @@ button{margin-top:22px;border:0;border-radius:40px;padding:14px 28px;font-size:1
 .heart{position:fixed;color:#ff2d55;pointer-events:none;z-index:2;text-shadow:0 0 10px #ff2d55;animation:hf 4s ease-out forwards}
 @keyframes hf{0%{transform:scale(.2);opacity:0}10%{opacity:1}50%{margin-left:var(--dx)}100%{transform:translateY(-90vh) scale(1.4);opacity:0}}
 @media(max-height:680px){h1{font-size:1.8rem}.big{font-size:2.6rem}}
+#mute{position:fixed;top:10px;right:10px;z-index:3;margin:0;padding:8px 12px;display:none}
 </style>
 </head>
 <body>
 <canvas id="sky"></canvas>
 <main id="app"></main>
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
+<button id="mute" aria-label="Music on or off">🔊</button>
 <svg id="cats" viewBox="0 0 210 120"><g transform="translate(22 0)"><g id="tom"><g transform="">
 <path d="M18 112 Q-8 108 2 80" fill="none" stroke="#f4a04c" stroke-width="9" stroke-linecap="round"/>
 <ellipse cx="38" cy="98" rx="27" ry="24" fill="#f4a04c"/>
@@ -157,6 +160,12 @@ function show(){const s=scenes[i];party=!!s.party;timers.forEach(clearTimeout);t
  app.querySelector("button").onclick=e=>{burst(e.clientX,e.clientY);app.style.opacity=0;
   setTimeout(()=>{i=(i+1)%scenes.length;show();app.style.opacity=1},500)}}
 show();
+/* phones only allow music after a tap */
+const song=document.getElementById("song"),mute=document.getElementById("mute");
+let started=false;
+app.addEventListener("click",e=>{if(started||!e.target.closest("button"))return;
+ song.play().then(()=>{started=true;mute.style.display="block"}).catch(()=>{})});
+mute.onclick=()=>{if(song.paused){song.play();mute.textContent="🔊"}else{song.pause();mute.textContent="🔇"}};
 </script>
 </body>
 </html>
