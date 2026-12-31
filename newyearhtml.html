@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>For Gunaaa Thangowwwww ❤</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(circle at 50% 100%,#7a2a78,#2c1260 45%,#110830 100%) fixed;color:#fff;font-family:system-ui,sans-serif;text-align:center;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 22px 115px;transition:opacity .5s}
+h1{font-size:2.2rem;margin-bottom:14px}
+.gold{color:#ffcc55;font-family:Georgia,serif;font-style:italic;font-weight:400}
+.big{font-size:3.2rem;display:block}
+p{line-height:1.6;margin:8px 0;max-width:420px}
+.in{animation:up .9s both}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+button{margin-top:22px;border:0;border-radius:40px;padding:14px 28px;font-size:1rem;font-weight:700;color:#3a1650;background:linear-gradient(#ffe08a,#ffb52e);box-shadow:0 0 24px #ffb52e66;cursor:pointer}
+.emoji{font-size:6rem;filter:drop-shadow(0 0 25px #ffa53a);animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-16px)}}
+.card{background:#fdeccb;color:#3a1650;border-radius:8px;padding:11px 14px;width:100%;max-width:300px;margin-top:8px;font:italic 1.05rem Georgia,serif;box-shadow:0 12px 30px #0006}
+.photos{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px;width:100%;max-width:380px}
+.lantern{width:110px;height:140px;border-radius:30px 30px 14px 14px;background:linear-gradient(#ff8a2a,#ffe27a);box-shadow:0 0 50px 12px #ff9a3a99;display:flex;align-items:center;justify-content:center;font-size:3rem;color:#e0344f;margin-bottom:34px;animation:float 3s ease-in-out infinite}
+.sky-l{position:fixed;bottom:-60px;width:26px;height:34px;border-radius:8px 8px 4px 4px;background:linear-gradient(#ff8a2a,#ffe27a);box-shadow:0 0 18px #ff9a3a;opacity:.8;pointer-events:none;animation:rise linear infinite}
+@keyframes rise{to{transform:translate(30px,-120vh)}}
+.stage{position:relative;width:100%;max-width:340px;height:170px}
+.rocket{position:absolute;bottom:0;width:26px;height:90px;border-radius:4px;background:repeating-linear-gradient(35deg,#c8245a 0 10px,#ffcc55 10px 15px);animation:fly 1.4s ease-in forwards}
+.rocket:before{content:"";position:absolute;top:-24px;left:-3px;border:16px solid transparent;border-top:0;border-bottom:24px solid #9b4dd6}
+.rocket:after{content:"";position:absolute;top:100%;left:12px;width:2px;height:40px;background:linear-gradient(#ffcc55,transparent)}
+@keyframes fly{0%,30%{transform:none}100%{transform:translateY(-55vh);opacity:0}}
+.wish{font-size:1.2rem;font-weight:700;color:#ffe29a}
+#wish{min-height:150px}
+.toast{display:flex;justify-content:center;height:170px;margin-bottom:12px}
+.glass{width:80px;height:170px;transform-origin:50% 100%}
+.glass.l{animation:cl 1.4s .3s both}
+.glass.r{animation:cr 1.4s .3s both}
+@keyframes cl{0%{transform:translateX(-120px) rotate(-10deg)}70%{transform:translateX(5px) rotate(14deg)}100%{transform:rotate(9deg)}}
+@keyframes cr{0%{transform:translateX(120px) rotate(10deg)}70%{transform:translateX(-5px) rotate(-14deg)}100%{transform:rotate(-9deg)}}
+.flip{width:30%;max-width:120px;height:150px;perspective:800px;cursor:pointer}
+.flip div{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s}
+.flip.on div{transform:rotateY(180deg)}
+.flip span{position:absolute;inset:0;padding:8px 8px 30px;background:#fffdf5;box-shadow:0 10px 25px #0007;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip .front{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px;color:#c8245a;font:italic 1.1rem Georgia,serif}
+.front b{font-size:3rem;font-style:normal}
+.flip .back{transform:rotateY(180deg)}
+.flip img{width:100%;height:100%;object-fit:cover;display:block;background:#d9a6c8;color:#c8245a}
+#cats{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:165px;height:94px;pointer-events:none;z-index:2;overflow:visible}
+#tom{animation:kl 2.6s ease-in-out infinite}
+#molly{animation:kr 2.6s ease-in-out infinite}
+@keyframes kl{0%,20%,85%,100%{transform:none}45%,65%{transform:translateX(9px) rotate(5deg)}}
+@keyframes kr{0%,20%,85%,100%{transform:none}45%,65%{transform:translateX(-9px) rotate(-5deg)}}
+#tom,#molly{transform-box:fill-box;transform-origin:50% 100%}
+.heart{position:fixed;color:#ff2d55;pointer-events:none;z-index:2;text-shadow:0 0 10px #ff2d55;animation:hf 4s ease-out forwards}
+@keyframes hf{0%{transform:scale(.2);opacity:0}10%{opacity:1}50%{margin-left:var(--dx)}100%{transform:translateY(-90vh) scale(1.4);opacity:0}}
+@media(max-height:680px){h1{font-size:1.8rem}.big{font-size:2.6rem}}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<main id="app"></main>
+<svg id="cats" viewBox="0 0 210 120"><g transform="translate(22 0)"><g id="tom"><g transform="">
+<path d="M18 112 Q-8 108 2 80" fill="none" stroke="#f4a04c" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="38" cy="98" rx="27" ry="24" fill="#f4a04c"/>
+<path d="M14 46 L14 14 L34 30Z M66 46 L66 14 L46 30Z" fill="#f4a04c"/>
+<path d="M18 33 L18 21 L27 29Z M62 33 L62 21 L53 29Z" fill="#ff9db5"/>
+<circle cx="40" cy="54" r="29" fill="#f4a04c"/>
+<path d="M31 50 q5 -6 10 0 M51 50 q5 -6 10 0" fill="none" stroke="#5a2a10" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="31" cy="63" r="5" fill="#ff9db5" opacity=".7"/><path d="M62 58 l8 0 l-4 5Z" fill="#e0567a"/>
+<path d="M20 60 L2 57 M20 66 L4 70" stroke="#fff" stroke-width="1.2"/>
+<path d="M40 82 L24 74 L24 92Z M40 82 L56 74 L56 92Z" fill="#3aa0ff"/><circle cx="40" cy="82" r="4" fill="#1d6fc4"/></g></g></g><g transform="translate(108 0)"><g id="molly"><g transform="translate(80 0) scale(-1 1)">
+<path d="M18 112 Q-8 108 2 80" fill="none" stroke="#f6f1ea" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="38" cy="98" rx="27" ry="24" fill="#f6f1ea"/>
+<path d="M14 46 L14 14 L34 30Z M66 46 L66 14 L46 30Z" fill="#f6f1ea"/>
+<path d="M18 33 L18 21 L27 29Z M62 33 L62 21 L53 29Z" fill="#ff9db5"/>
+<circle cx="40" cy="54" r="29" fill="#f6f1ea"/>
+<path d="M31 50 q5 -6 10 0 M51 50 q5 -6 10 0" fill="none" stroke="#4a3550" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="31" cy="63" r="5" fill="#ff9db5" opacity=".7"/><path d="M62 58 l8 0 l-4 5Z" fill="#e0567a"/>
+<path d="M20 60 L2 57 M20 66 L4 70" stroke="#fff" stroke-width="1.2"/>
+<path d="M58 28 L44 18 L44 38Z M58 28 L72 18 L72 38Z" fill="#ff4f8b"/><circle cx="58" cy="28" r="4" fill="#c81e5c"/></g></g></g></svg>
+<script>
+/* ===== EDIT YOUR WORDS HERE ===== */
+const HER="Gunaaa Thangowwwww", ME="Kathir";
+const PHOTOS=["photo1.jpg","photo2.jpg","photo3.jpg"];
+const glass=side=>`<svg class="glass ${side}" viewBox="0 0 80 170"><path d="M20 10 L60 10 Q62 80 40 95 Q18 80 20 10Z" fill="#fff2" stroke="#fff" stroke-width="2"/><path d="M22 35 L58 35 Q56 80 40 91 Q24 80 22 35Z" fill="#ffc83d"/><path d="M40 95 V155 M22 160 H58" stroke="#fff" stroke-width="3"/><circle cx="34" cy="70" r="2" fill="#fff"/><circle cx="46" cy="55" r="2.5" fill="#fff"/><circle cx="40" cy="45" r="1.5" fill="#fff"/></svg>`;
+const scenes=[
+ {button:"Open your surprise",html:`
+  <p class="gold">From ${ME}</p>
+  <h1>Happy New Year,<span class="gold big">${HER}</span></h1>
+  <p>Before the world starts wishing you, I wanted my turn, my dear wife.</p>`},
+ {button:"Read it",html:`
+  <div class="lantern">❤</div><h1>I made something for you</h1>`},
+ {button:"See my wishes",html:`
+  <h1>A letter for you</h1>
+  <p>${HER}, thank you for being my home all through 2026.</p>
+  <p>You make ordinary days feel special, even the busy and tiring ones.</p>
+  <p>In 2027 I want more evenings together, more silly laughs and more of you.</p>
+  <p class="gold">Yours always, ${ME}</p>`},
+ {button:"My promises",rockets:["Good health and a peaceful heart","Every dream of yours coming closer","A smile on your face every single day"],html:`
+  <h1>My wishes for you</h1>
+  <div id="wish"></div>
+  <div class="stage" id="stage"></div>`},
+ {button:"A toast",html:`
+  <h1>What I promise you <span class="gold">in 2027</span></h1>
+  <div class="card">To listen, even when I'm tired</div>
+  <div class="card">To stand by you, always</div>
+  <div class="card">To make time just for us</div>`},
+ {button:"Our memories",html:`
+  <div class="toast">${glass("l")}${glass("r")}</div>
+  <h1>My first toast of 2027<br><span class="gold">is to you, ${HER}</span></h1>
+  <p>To us, and everything we're still going to build.</p>`},
+ {button:"One last thing",html:`
+  <h1>More of these, <span class="gold">in 2027</span></h1>
+  <p>Tap each card</p><div class="photos">${PHOTOS.map(s=>`<div class="flip" onclick="this.classList.toggle('on')"><div><span class="front"><b>❤</b>Tap me</span><span class="back"><img src="${s}" alt="Us" onerror="this.removeAttribute('src');this.alt='❤'"></span></div></div>`).join("")}</div>`},
+ {button:"Watch again",party:true,html:`
+  <p>Every plan I make has you in it.</p>
+  <h1>You are my 2027.<span class="gold big">You are my love.</span></h1>
+  <p>Happy New Year pondatii ❤</p>
+  <p class="gold" style="font-size:1.3rem">Kathir🤍Gunaa<br>🫂🤍🖤🧣🕊️🌷💞♾️🪬✨</p>`}
+];
+/* ===== ANIMATION (no need to edit) ===== */
+const app=document.getElementById("app"),c=document.getElementById("sky"),x=c.getContext("2d");
+let i=0,parts=[],party=false,stars=[],timers=[];
+const later=(f,ms)=>timers.push(setTimeout(f,ms));
+for(let n=0;n<12;n++){const l=document.createElement("div");l.className="sky-l";
+ l.style.cssText=`left:${Math.random()*95}%;animation-duration:${9+Math.random()*9}s;animation-delay:${-Math.random()*18}s;scale:${.5+Math.random()*.7}`;
+ document.body.insertBefore(l,app)}
+function size(){c.width=innerWidth;c.height=innerHeight;
+ stars=Array.from({length:120},()=>({x:Math.random()*c.width,y:Math.random()*c.height,r:Math.random()*1.6,p:Math.random()*6}))}
+addEventListener("resize",size);size();
+function burst(px,py){const h=Math.random()*360;
+ for(let k=0;k<60;k++){const a=k/60*6.283,v=1+Math.random()*3;
+  parts.push({x:px,y:py,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:70,col:`hsl(${h},90%,70%)`})}}
+function draw(t){x.clearRect(0,0,c.width,c.height);
+ x.fillStyle="#fff";
+ for(const s of stars){x.globalAlpha=.3+.6*Math.abs(Math.sin(t/900+s.p));x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill()}
+ if(party&&Math.random()<.03)burst(Math.random()*c.width,Math.random()*c.height*.5);
+ parts=parts.filter(p=>p.life>0);
+ for(const p of parts){p.x+=p.vx;p.y+=p.vy;p.vy+=.03;p.life--;x.globalAlpha=p.life/70;x.fillStyle=p.col;x.fillRect(p.x,p.y,3,3)}
+ x.globalAlpha=1;requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+function heart(){const h=document.createElement("div"),r=document.getElementById("cats").getBoundingClientRect();
+ h.className="heart";h.textContent="❤";
+ h.style.cssText=`left:${r.left+r.width/2-10}px;top:${r.top+20}px;font-size:${18+Math.random()*16}px;--dx:${Math.random()*120-60}px`;
+ document.body.appendChild(h);setTimeout(()=>h.remove(),4000)}
+/* one heart per kiss, matched to the 2.6s kiss animation */
+setTimeout(()=>{heart();setInterval(heart,2600)},1300);
+function show(){const s=scenes[i];party=!!s.party;timers.forEach(clearTimeout);timers=[];
+ app.innerHTML=s.html+`<button>${s.button}</button>`;
+ [...app.children].forEach((el,n)=>{el.classList.add("in");if(!el.classList.contains("emoji"))el.style.animationDelay=n*.5+"s"});
+ scrollTo(0,0);
+ (s.rockets||[]).forEach((w,n,all)=>later(()=>{const st=document.getElementById("stage"),r=document.createElement("div");
+  r.className="rocket";r.style.left=(20+n*27)+"%";st.appendChild(r);
+  later(()=>{const q=r.getBoundingClientRect(),px=q.left+13,py=innerHeight*.18;burst(px,py);burst(px+40,py+30);
+   const t=document.createElement("p");t.className="wish in";t.textContent=w;document.getElementById("wish").appendChild(t);r.remove()},1400)},600+n*2200));
+ if(s.html.includes('class="toast"'))later(()=>burst(innerWidth/2,innerHeight*.28),1300);
+ app.querySelector("button").onclick=e=>{burst(e.clientX,e.clientY);app.style.opacity=0;
+  setTimeout(()=>{i=(i+1)%scenes.length;show();app.style.opacity=1},500)}}
+show();
+</script>
+</body>
+</html>
